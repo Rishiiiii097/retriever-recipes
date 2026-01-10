@@ -5,7 +5,11 @@
     "keywords": [
         "Taxon > plants"
     ],
-    "licenses": [{"name": "CC0-1.0"}],
+    "licenses": [
+        {
+            "name": "CC0-1.0"
+        }
+    ],
     "name": "dicerandra-frutescens",
     "resources": [
         {
@@ -17,6 +21,6 @@
     ],
     "retriever": "True",
     "retriever_minimum_version": "2.0.0-dev",
-    "version": "1.0.2",
+    "version": "1.0.4",
     "title": "Demography of the endemic mint Dicerandra frutescens in Florida scrub"
 }

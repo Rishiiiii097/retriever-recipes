@@ -3,8 +3,24 @@
     "citation": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, 2019. fdc.nal.usda.gov",
     "description": "The data shows the nutrient and food component values and weights for foods and beverages reported in America dietary survey component of the National Health and Nutrition Examination Survey",
     "homepage": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/database-links/",
-    "keywords": ["chemical analysis", " food", " FoodData Central", " agricultural", " MAFCL", " Food Surveys", "  Dietary Supplement ", "Diet", " USDA NHANES", " nutrition", " health"],
-    "licenses": [{"name": "" }],
+    "keywords": [
+        "chemical analysis",
+        " food",
+        " FoodData Central",
+        " agricultural",
+        " MAFCL",
+        " Food Surveys",
+        "  Dietary Supplement ",
+        "Diet",
+        " USDA NHANES",
+        " nutrition",
+        " health"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "name": "usda-mafcl-fooddatacenteral-fndds",
     "resources": [
         {
@@ -352,5 +368,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Food and Nutrient Database for Dietary Studies 2013-2014 (FNDDS 2013-2014)",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

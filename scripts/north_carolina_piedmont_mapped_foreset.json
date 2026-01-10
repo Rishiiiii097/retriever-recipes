@@ -3,8 +3,19 @@
     "citation": "",
     "description": "Mapped Forest Stands of North Carolina Piedmont Forest LTREB Project",
     "homepage": "http://labs.bio.unc.edu/Peet/PEL/df.htm",
-    "keywords": ["North Carolina", "Forest", "tree", "spatial patterns", "gap dynamics", "demographic"],
-    "licenses": [{"name": ""}],
+    "keywords": [
+        "North Carolina",
+        "Forest",
+        "tree",
+        "spatial patterns",
+        "gap dynamics",
+        "demographic"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "name": "north-carolina-piedmont-mapped-foreset",
     "resources": [
         {
@@ -1185,5 +1196,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "The North Carolina Piedmont Forest LTREB Project, Mapped Forest Stands",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

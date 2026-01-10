@@ -4,8 +4,14 @@
     "description": "The Agricultural Region of Alberta Soil Inventory Database (AGRASID3.0) Detailed Soil Survey dataset series at a scale of 1:100 000 consists of geo-referenced soil polygons with linkages to attribute data found in the associated Component File (CMP), Soil Names File (SNF) and Soil Layer File (SLF).",
     "encoding": "utf-8",
     "homepage": "https://open.canada.ca/data/en/dataset/9150ad66-73f7-444f-a67c-4be5cf676453",
-    "keywords": ["Soil taxonomy"],
-    "licenses": [{"name": "Open Government Licence - Canada"}],
+    "keywords": [
+        "Soil taxonomy"
+    ],
+    "licenses": [
+        {
+            "name": "Open Government Licence - Canada"
+        }
+    ],
     "name": "alberta-detailed-soil-survey",
     "resources": [
         {
@@ -499,5 +505,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Alberta Detailed Soil Survey",
-    "version": "1.0.1"
+    "version": "1.0.3"
 }

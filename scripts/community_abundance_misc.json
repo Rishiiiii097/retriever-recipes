@@ -1,7 +1,11 @@
 {
     "citation": "Baldridge, Elita, A Data-intensive Assessment of the Species Abundance Distribution(2013). All Graduate Theses and Dissertations. Paper 4276.",
     "description": "Community abundance data for fish, reptiles, amphibians, beetles, spiders, and birds, compiled from the literature by Elita Baldridge.",
-    "licenses": [{"name": "CC0-1.0"}],
+    "licenses": [
+        {
+            "name": "CC0-1.0"
+        }
+    ],
     "name": "community-abundance-misc",
     "resources": [
         {
@@ -26,5 +30,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.0.dev",
     "title": "Miscellaneous Abundance Database (figshare 2012)",
-    "version": "1.0.3"
+    "version": "1.0.5"
 }

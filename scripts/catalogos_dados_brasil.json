@@ -1,10 +1,16 @@
 {
-    "citation": "Augusto Herrmann, Catálogos de dados abertos no Brasil, (2015), https://github.com/dadosgovbr/catalogos-dados-brasil",
-    "description": "Um catálogo de dados é uma coleção curada de metadados a respeito de conjuntos de dados",
+    "citation": "Augusto Herrmann, Cat\u00e1logos de dados abertos no Brasil, (2015), https://github.com/dadosgovbr/catalogos-dados-brasil",
+    "description": "Um cat\u00e1logo de dados \u00e9 uma cole\u00e7\u00e3o curada de metadados a respeito de conjuntos de dados",
     "encoding": "utf-8",
     "homepage": "https://github.com/dadosgovbr/catalogos-dados-brasil",
-    "keywords": ["brazil"],
-    "licenses": [{"name": "MIT"}],
+    "keywords": [
+        "brazil"
+    ],
+    "licenses": [
+        {
+            "name": "MIT"
+        }
+    ],
     "name": "catalogos-dados-brasil",
     "resources": [
         {
@@ -13,11 +19,11 @@
             "schema": {
                 "fields": [
                     {
-                        "name": "solução",
+                        "name": "solu\u00e7\u00e3o",
                         "type": "char"
                     },
                     {
-                        "name": "tipo_de_licença",
+                        "name": "tipo_de_licen\u00e7a",
                         "type": "char"
                     },
                     {
@@ -38,7 +44,7 @@
             "schema": {
                 "fields": [
                     {
-                        "name": "título",
+                        "name": "t\u00edtulo",
                         "type": "char"
                     },
                     {
@@ -46,7 +52,7 @@
                         "type": "char"
                     },
                     {
-                        "name": "município",
+                        "name": "munic\u00edpio",
                         "type": "char"
                     },
                     {
@@ -62,7 +68,7 @@
                         "type": "char"
                     },
                     {
-                        "name": "solução",
+                        "name": "solu\u00e7\u00e3o",
                         "type": "char"
                     }
                 ]
@@ -72,6 +78,6 @@
     ],
     "retriever": "True",
     "retriever_minimum_version": "2.3.2",
-    "title": "Mapeamento de iniciativas (e catálogos) de dados abertos governamentais no Brasil.",
-    "version": "1.0.0"
+    "title": "Mapeamento de iniciativas (e cat\u00e1logos) de dados abertos governamentais no Brasil.",
+    "version": "1.0.2"
 }

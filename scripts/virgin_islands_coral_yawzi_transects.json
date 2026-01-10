@@ -8,7 +8,11 @@
         "Time Series",
         "Scleractinia Community Ecology"
     ],
-    "licenses": [{"name": "CC BY 4.0"}],
+    "licenses": [
+        {
+            "name": "CC BY 4.0"
+        }
+    ],
     "name": "virgin-islands-coral-yawzi-transects",
     "resources": [
         {
@@ -67,5 +71,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Virgin Islands National Park, Coral Reef, Population Dynamics: Scleractinian corals",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

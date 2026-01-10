@@ -3,15 +3,16 @@
     "description": "Database containing information on Wisconsin Breast Cancer Diagnostics",
     "homepage": "http://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+%28Diagnostic%29",
     "keywords": [
-	"cancer",
-	"health",
-	"disease",
-	"medicine"],
+        "cancer",
+        "health",
+        "disease",
+        "medicine"
+    ],
     "name": "breast-cancer-wi",
     "resources": [
         {
             "dialect": {
-                 "missingValues": [
+                "missingValues": [
                     "?"
                 ],
                 "delimiter": ",",
@@ -196,5 +197,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.0.dev",
     "title": "Wisconsin Breast Cancer Database",
-    "version": "1.2.2"
+    "version": "1.2.4"
 }

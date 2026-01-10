@@ -18,7 +18,9 @@
                 "do_not_bulk_insert": "True",
                 "delimiter": ",",
                 "missingValues": [
-                    "N/A", " $-", "\\n"
+                    "N/A",
+                    " $-",
+                    "\\n"
                 ]
             },
             "name": "buildbpss",
@@ -1254,5 +1256,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "BUILDBPS: Facilities and educational data for boston public schools",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

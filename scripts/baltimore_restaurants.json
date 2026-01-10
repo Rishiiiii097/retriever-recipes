@@ -3,7 +3,10 @@
     "description": "List of restaurants on Baltimore City",
     "encoding": "utf-8",
     "homepage": "https://catalog.data.gov/dataset/restaurants-15baa",
-    "keywords": ["Restaurant", "Baltimore City"],
+    "keywords": [
+        "Restaurant",
+        "Baltimore City"
+    ],
     "licenses": [],
     "name": "baltimore-restaurants",
     "resources": [
@@ -53,5 +56,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Restaurant in Baltimore city",
-    "version": "1.0.1"
+    "version": "1.0.3"
 }

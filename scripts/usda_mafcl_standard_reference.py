@@ -1,3 +1,4 @@
+version = "1.0.1"
 #retriever
 # Data types for the tables are included in the zip
 

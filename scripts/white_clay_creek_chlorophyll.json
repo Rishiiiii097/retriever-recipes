@@ -2,14 +2,24 @@
     "citation": "Newbold, J. D.; Damiano, S. G. (2013). White Clay Creek - Chlorophyll (2001-2012). Stroud Water Research Center.",
     "description": "Stream Chlorophyll and Pheophytin data collected by Stroud Water Research Center",
     "homepage": "https://czo.stroudcenter.org/data/white-clay-creek-chlorophyll-pheophytin-2001-2012/",
-    "keywords": ["white clay creek", "christina river", "stroud water research center"],
-    "licenses": [{"name": ""}],
+    "keywords": [
+        "white clay creek",
+        "christina river",
+        "stroud water research center"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "name": "white-clay-creek-chlorophyll",
     "resources": [
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 32
             },
             "name": "wcc_chla_2001",
@@ -65,7 +75,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 32
             },
             "name": "wcc_chla_2002",
@@ -121,7 +133,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 32
             },
             "name": "wcc_chla_2003",
@@ -177,7 +191,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 32
             },
             "name": "wcc_chla_2004",
@@ -233,7 +249,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 32
             },
             "name": "wcc_chla_2005",
@@ -289,7 +307,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 32
             },
             "name": "wcc_chla_2006",
@@ -345,7 +365,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 32
             },
             "name": "wcc_chla_2007",
@@ -401,7 +423,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 32
             },
             "name": "wcc_chla_2008",
@@ -457,7 +481,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 32
             },
             "name": "wcc_chla_2009",
@@ -513,7 +539,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 32
             },
             "name": "wcc_chla_2010",
@@ -569,7 +597,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 32
             },
             "name": "wcc_chla_2011",
@@ -625,7 +655,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 32
             },
             "name": "wcc_chla_2012",
@@ -678,10 +710,9 @@
             },
             "url": "https://czo.stroudcenter.org/data/wp-content/uploads/sites/5/2014/10/WCC_CHLA_2012.csv"
         }
-
     ],
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
-    "title": "White Clay Creek – Chlorophyll – Pheophytin (2001-2012)",
-    "version": "1.0.0"
+    "title": "White Clay Creek \u2013 Chlorophyll \u2013 Pheophytin (2001-2012)",
+    "version": "1.0.2"
 }

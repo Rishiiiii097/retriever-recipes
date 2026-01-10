@@ -13,7 +13,15 @@
     },
     "geom_type": "Polygon",
     "homepage": "https://data.fs.usda.gov/geodata/edw/datasets.php",
-    "keywords": ["environment", "wildland fire", "FIRESTAT", "NWCG", "US Forest Service National GIS Data Dictionary Standard", "GIS", "wildland fire perimeter"],
+    "keywords": [
+        "environment",
+        "wildland fire",
+        "FIRESTAT",
+        "NWCG",
+        "US Forest Service National GIS Data Dictionary Standard",
+        "GIS",
+        "wildland fire perimeter"
+    ],
     "licenses": [],
     "name": "national-usfs-finalfire-perimeter",
     "resources": [
@@ -206,5 +214,5 @@
     "retriever_minimum_version": "2.1.0",
     "spatial_ref": "GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4269\"]]",
     "title": "The USA Final Fire Perimeter dataset, National USFS Final Fire Perimeter",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

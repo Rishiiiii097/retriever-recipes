@@ -3,8 +3,24 @@
     "citation": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, 2019. fdc.nal.usda.gov",
     "description": "The data is compiled from public-private partnership that provides values for nutrients in branded and private label foods that appear on the product label",
     "homepage": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/database-links/",
-    "keywords": ["chemical analysis", " food", " FoodData Central", " agricultural", " MAFCL", " Food Surveys", "  Dietary Supplement ", "Diet", " USDA NHANES", " nutrition", " health"],
-    "licenses": [{"name": "" }],
+    "keywords": [
+        "chemical analysis",
+        " food",
+        " FoodData Central",
+        " agricultural",
+        " MAFCL",
+        " Food Surveys",
+        "  Dietary Supplement ",
+        "Diet",
+        " USDA NHANES",
+        " nutrition",
+        " health"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "name": "usda-mafcl-fooddatacenteral-brandedfoods",
     "resources": [
         {
@@ -257,5 +273,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "USDA Global Branded Food Products Database (Branded Foods)",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

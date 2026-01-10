@@ -8,7 +8,6 @@
         "time-series",
         "mammals"
     ],
-
     "name": "fray-jorge-ecology",
     "resources": [
         {
@@ -300,7 +299,6 @@
                     "Apr-05",
                     "Aug-05",
                     "Dec-05"
-                    
                 ],
                 "fields": [
                     {
@@ -348,5 +346,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.0.dev",
     "title": "Fray Jorge community ecology database (Kelt et al. 2013)",
-    "version": "1.4.2"
+    "version": "1.4.4"
 }

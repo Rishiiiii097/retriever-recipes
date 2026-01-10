@@ -2,8 +2,17 @@
     "citation": "",
     "description": "Fernow experimental Forest, LTREB, See Data policy",
     "homepage": "http://www.as.wvu.edu/fernow/data.html",
-    "keywords": ["Watersheds", "LTREB", "Forest Ecosystems", "Soil Chemistry"],
-    "licenses": [{"name": ""}],
+    "keywords": [
+        "Watersheds",
+        "LTREB",
+        "Forest Ecosystems",
+        "Soil Chemistry"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "name": "fernow-watershed-acidification",
     "resources": [
         {
@@ -11,9 +20,12 @@
                 "delimiter": ","
             },
             "name": "leaf_litterfall_data",
-            "xls_sheets": [6, "Fernow Experimental Forest autumnal leaf litterfall data.xlsx"],
+            "xls_sheets": [
+                6,
+                "Fernow Experimental Forest autumnal leaf litterfall data.xlsx"
+            ],
             "path": "leaf_litterfall_data.csv",
-            "citation":"Data Set Citation = Adams, M.B. 2013. Fernow Experimental Forest autumnal leaf litterfall data, 1988-2013. Parsons, WV. USA: Department of Agriculture, Forest Service, North Central Research Station.",
+            "citation": "Data Set Citation = Adams, M.B. 2013. Fernow Experimental Forest autumnal leaf litterfall data, 1988-2013. Parsons, WV. USA: Department of Agriculture, Forest Service, North Central Research Station.",
             "schema": {
                 "fields": [
                     {
@@ -48,7 +60,10 @@
             "dialect": {
                 "delimiter": ","
             },
-            "xls_sheets": [3, "WS 3 and 7 Soil chemistry data 2011.xlsx"],
+            "xls_sheets": [
+                3,
+                "WS 3 and 7 Soil chemistry data 2011.xlsx"
+            ],
             "name": "soil_chemistry_plot_coordinates",
             "path": "soil_chemistry_plot_coordinates.csv",
             "schema": {
@@ -103,7 +118,10 @@
                 "header_rows": 6
             },
             "name": "soil_chemistry_data",
-            "xls_sheets": [4, "WS 3 and 7 Soil chemistry data 2011.xlsx" ],
+            "xls_sheets": [
+                4,
+                "WS 3 and 7 Soil chemistry data 2011.xlsx"
+            ],
             "path": "ws37Soil_chemistry_data_2011.csv",
             "schema": {
                 "fields": [
@@ -366,7 +384,10 @@
                 "header_rows": 6
             },
             "name": "lysimeter_solution_chemistry",
-            "xls_sheets": [2, "WS 3 and WS 4 Lysimeter Data 1989 to 2012.xlsx"],
+            "xls_sheets": [
+                2,
+                "WS 3 and WS 4 Lysimeter Data 1989 to 2012.xlsx"
+            ],
             "citation": "Adams, M.B. 2016. Fernow Experimental Forest lysimeter data, 2004-2011. Parsons, WV. USA: Department of Agriculture, Forest Service, North Central Research Station.",
             "path": "lysimeter_solution_chemistry.csv",
             "schema": {
@@ -500,7 +521,10 @@
                 "header_rows": 5
             },
             "name": "root_plot_locations",
-            "xls_sheets": [2, "WS 3 and 7 Root Data.xlsx"],
+            "xls_sheets": [
+                2,
+                "WS 3 and 7 Root Data.xlsx"
+            ],
             "path": "root_plot_locations.csv",
             "citation": "Adams, M.B. 2016. Fernow Experimental Forest Watershed Acidification Root Data, 1991. Parsons, WV. USA: Department of Agriculture, Forest Service, North Central Research Station.",
             "schema": {
@@ -535,7 +559,10 @@
                 "header_rows": 2
             },
             "name": "root_mass",
-            "xls_sheets": [3, "WS 3 and 7 Root Data.xlsx"],
+            "xls_sheets": [
+                3,
+                "WS 3 and 7 Root Data.xlsx"
+            ],
             "path": "root_mass.csv",
             "citation": "Adams, M.B. 2016. Fernow Experimental Forest Watershed Acidification Root Data, 1991. Parsons, WV. USA: Department of Agriculture, Forest Service, North Central Research Station.",
             "schema": {
@@ -616,7 +643,10 @@
                 "header_rows": 1
             },
             "name": "root_elemental_concentrations",
-            "xls_sheets": [4, "WS 3 and 7 Root Data.xlsx"],
+            "xls_sheets": [
+                4,
+                "WS 3 and 7 Root Data.xlsx"
+            ],
             "path": "root_elemental_concentrations.csv",
             "citation": "Adams, M.B. 2016. Fernow Experimental Forest Watershed Acidification Root Data, 1991. Parsons, WV. USA: Department of Agriculture, Forest Service, North Central Research Station.",
             "schema": {
@@ -692,10 +722,9 @@
             },
             "url": "http://www.as.wvu.edu/fernow/Assests/Data%20Sets/WS%203%20and%207%20Root%20Data.xlsx"
         }
-
     ],
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Whole Watershed Acidification Experiment, Fernow experimental Forest, LTREB",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

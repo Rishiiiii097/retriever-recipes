@@ -17,6 +17,6 @@
     ],
     "retriever": "True",
     "retriever_minimum_version": "2.0.0-dev",
-    "version": "1.0.3",
+    "version": "1.0.5",
     "title": "First-flowering dates of plants in the Northern Great Plains"
 }

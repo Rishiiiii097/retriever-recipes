@@ -1,3 +1,4 @@
+version = "1.0.1"
 #retriever
 """Retriever script for National Phenology Network data
 The dataset contains observation data retrieved from start date to current date

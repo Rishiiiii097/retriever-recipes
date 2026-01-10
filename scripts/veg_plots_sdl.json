@@ -109,7 +109,7 @@
             },
             "name": "Plot_corners",
             "schema": {
-              "fields": [
+                "fields": [
                     {
                         "name": "plot",
                         "type": "char"
@@ -288,7 +288,7 @@
             },
             "name": "Count1906",
             "schema": {
-              "fields": [
+                "fields": [
                     {
                         "name": "plot",
                         "type": "int"
@@ -341,7 +341,7 @@
             },
             "name": "SMCover",
             "schema": {
-              "fields": [
+                "fields": [
                     {
                         "name": "code",
                         "type": "char"
@@ -408,7 +408,7 @@
             },
             "name": "Stake_info",
             "schema": {
-              "fields": [
+                "fields": [
                     {
                         "name": "stkphnum",
                         "type": "char"
@@ -469,7 +469,7 @@
             },
             "name": "Photo_info",
             "schema": {
-              "fields": [
+                "fields": [
                     {
                         "name": "ordered",
                         "type": "int"
@@ -550,5 +550,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.0.dev",
     "title": "Sonoran Desert Lab perennials vegetation plots",
-    "version": "2.0.1"
+    "version": "2.0.3"
 }

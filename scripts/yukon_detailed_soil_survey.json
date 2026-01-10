@@ -4,8 +4,14 @@
     "description": "The Yukon Detailed Soil Survey dataset series consists of geo-referenced soil polygons with linkages to attribute data found in the associated Component File (CMP), Soil Names File (SNF) and Soil Layer File (SLF)",
     "encoding": "utf-8",
     "homepage": "https://open.canada.ca/data/en/dataset/91c39230-fb8d-45f7-8af9-11257a549710",
-    "keywords": ["Soil taxonomy"],
-    "licenses": [{"name": "Open Government Licence - Canada"}],
+    "keywords": [
+        "Soil taxonomy"
+    ],
+    "licenses": [
+        {
+            "name": "Open Government Licence - Canada"
+        }
+    ],
     "name": "yukon-detailed-soil-survey",
     "resources": [
         {
@@ -583,5 +589,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Yukon Detailed Soil Survey",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

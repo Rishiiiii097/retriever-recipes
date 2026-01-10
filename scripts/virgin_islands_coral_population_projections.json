@@ -2,8 +2,27 @@
     "citation": "Edmunds, P.J., 2015. A quarter-century demographic analysis of the Caribbean coral, Orbicella annularis, and projections of population size over the next century. Limnology and Oceanography, 60, pp.840-855.",
     "description": "Populations Dynamics and Population Projections data, Long-term Coral Reef Community Dynamics,  http://coralreefs.csun.edu/legal/use-policy/",
     "homepage": "http://coralreefs.csun.edu/data/data-catalogue/",
-    "keywords": ["Corals", "Virgin Islands", "Coral Reef", "Time Series", "Populations", "Ocean Acidification", "Reef Resistance and Resilience", "Population and Community Dynamics", "Coral Reefs", "Marine environments", "Polyps", "Scleractinian Coral", "Community", "Demographics"],
-    "licenses": [{"name": "CC BY 4.0"}],
+    "keywords": [
+        "Corals",
+        "Virgin Islands",
+        "Coral Reef",
+        "Time Series",
+        "Populations",
+        "Ocean Acidification",
+        "Reef Resistance and Resilience",
+        "Population and Community Dynamics",
+        "Coral Reefs",
+        "Marine environments",
+        "Polyps",
+        "Scleractinian Coral",
+        "Community",
+        "Demographics"
+    ],
+    "licenses": [
+        {
+            "name": "CC BY 4.0"
+        }
+    ],
     "name": "virgin-islands-coral-population-projections",
     "resources": [
         {
@@ -366,5 +385,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Virgin Islands National Park: Population Projections for Orbicella annularis",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

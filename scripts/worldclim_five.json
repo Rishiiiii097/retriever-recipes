@@ -2,10 +2,22 @@
     "archived": "zip",
     "citation": "Fick, S.E. and R.J. Hijmans, 2017. Worldclim 2: New 1-km spatial resolution climate surfaces for global land areas. International Journal of Climatology.",
     "datum": "WGS 84",
-    "description": "WorldClim variables at 5 minutes, minimum temperature (°C), maximum temperature (°C), precipitation (mm), solar radiation (kJ m-2 day-1), wind speed (m s-1), water vapor pressure (kPa), Bioclimatic variables",
+    "description": "WorldClim variables at 5 minutes, minimum temperature (\u00b0C), maximum temperature (\u00b0C), precipitation (mm), solar radiation (kJ m-2 day-1), wind speed (m s-1), water vapor pressure (kPa), Bioclimatic variables",
     "driver": "GTiff",
     "homepage": "http://worldclim.org/version2",
-    "keywords": ["average", "monthly", "climate", "minimum", "mean", "maximum", "temperature", "precipitation", "Bioclimatic", "GeoTiff", "Geospatial"],
+    "keywords": [
+        "average",
+        "monthly",
+        "climate",
+        "minimum",
+        "mean",
+        "maximum",
+        "temperature",
+        "precipitation",
+        "Bioclimatic",
+        "GeoTiff",
+        "Geospatial"
+    ],
     "licenses": [],
     "name": "worldclim-five",
     "projection": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
@@ -2082,5 +2094,5 @@
         "xOrigin": -180.0,
         "yOrigin": 90.0
     },
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

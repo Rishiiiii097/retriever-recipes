@@ -2,8 +2,22 @@
     "citation": "",
     "description": "This data is the rain Chemistry data used in Fernow Experimental Forest Monitoring, part of National Atmospheric Deposition Program, State of West Virginia (WV), ",
     "homepage": "http://nadp.slh.wisc.edu/data/sites/siteDetails.aspx?net=NTN&id=WV18",
-    "keywords": ["Precipitation chemistry", "climatology", "Meteorology", "Monitoring", "temperature", "climate", "Monongahela National Forest", "West Virginia", "fernow"],
-    "licenses": [{"name": ""}],
+    "keywords": [
+        "Precipitation chemistry",
+        "climatology",
+        "Meteorology",
+        "Monitoring",
+        "temperature",
+        "climate",
+        "Monongahela National Forest",
+        "West Virginia",
+        "fernow"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "name": "fernow-nadp-rain-chemistry",
     "resources": [
         {
@@ -922,5 +936,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "NTN Site WV18, Rain Chemistry data, National Atmospheric Deposition Program, State of West Virginia (WV)",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

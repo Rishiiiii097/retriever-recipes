@@ -16,7 +16,9 @@
             "dialect": {
                 "contains_pk": "False",
                 "delimiter": ",",
-                "missingValues": ["."]
+                "missingValues": [
+                    "."
+                ]
             },
             "name": "species_per_year",
             "schema": {
@@ -156,7 +158,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": [""]
+                "missingValues": [
+                    ""
+                ]
             },
             "name": "species_list",
             "schema": {
@@ -205,5 +209,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.0.dev",
     "title": "Long-term population dynamics of individually mapped Sonoran Desert winter annuals from the Desert Laboratory, Tucson AZ",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

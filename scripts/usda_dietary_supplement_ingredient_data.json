@@ -2,19 +2,33 @@
     "citation": "US Department of Agriculture, Agricultural Research Service, Nutrient Data Laboratory and US Department of Health and Human Services, National Institutes of Health, Office of Dietary Supplements. Dietary Supplement Ingredient Database (DSID) release 4.0, August 2017. Available from: https://dsid.usda.nih.gov",
     "description": "This is the fourth release of the Dietary Supplement Ingredient Database (DSID-4) which reports national estimates for ingredient levels in dietary supplements (DS), based on chemical analysis",
     "homepage": "https://dietarysupplementdatabase.usda.nih.gov/Data_Files.php",
-    "keywords": ["Dietary", "Agriculture", "foods", "chemical analysis"],
-    "licenses": [{"name": ""}],
+    "keywords": [
+        "Dietary",
+        "Agriculture",
+        "foods",
+        "chemical analysis"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "name": "usda-dietary-supplement-ingredient-data",
     "resources": [
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["*Not Reported"],
-                 "header_rows": 2
+                "missingValues": [
+                    "*Not Reported"
+                ],
+                "header_rows": 2
             },
             "name": "dsidingredientsandunits",
             "path": "DSID4AppendixA_DSIDIngredientsandUnits.csv",
-            "xls_sheets": [0, "DSID4AppendixA_DSIDIngredientsandUnits.xls"],
+            "xls_sheets": [
+                0,
+                "DSID4AppendixA_DSIDIngredientsandUnits.xls"
+            ],
             "schema": {
                 "fields": [
                     {
@@ -53,11 +67,14 @@
         {
             "dialect": {
                 "delimiter": ",",
-                 "header_rows": 2
+                "header_rows": 2
             },
             "name": "DSIDProductCategories",
             "path": "DSID4AppendixB_DSIDProductCategories.csv",
-            "xls_sheets": [0, "DSID4AppendixB_DSIDProductCategories.xls"],
+            "xls_sheets": [
+                0,
+                "DSID4AppendixB_DSIDProductCategories.xls"
+            ],
             "schema": {
                 "fields": [
                     {
@@ -117,11 +134,14 @@
         {
             "dialect": {
                 "delimiter": ",",
-                 "header_rows": 3
+                "header_rows": 3
             },
             "name": "table1",
             "path": "Table1.csv",
-            "xls_sheets": [0, "Table1_DSID4.xlsx"],
+            "xls_sheets": [
+                0,
+                "Table1_DSID4.xlsx"
+            ],
             "schema": {
                 "fields": [
                     {
@@ -230,11 +250,14 @@
         {
             "dialect": {
                 "delimiter": ",",
-                 "header_rows": 2
+                "header_rows": 2
             },
             "name": "table2",
             "path": "Table2.csv",
-            "xls_sheets": [0, "Table2_DSID4.xlsx"],
+            "xls_sheets": [
+                0,
+                "Table2_DSID4.xlsx"
+            ],
             "schema": {
                 "fields": [
                     {
@@ -312,11 +335,14 @@
         {
             "dialect": {
                 "delimiter": ",",
-                 "header_rows": 2
+                "header_rows": 2
             },
             "name": "table3",
             "path": "Table3.csv",
-            "xls_sheets": [0,"Table3_DSID4.xlsx"],
+            "xls_sheets": [
+                0,
+                "Table3_DSID4.xlsx"
+            ],
             "schema": {
                 "fields": [
                     {
@@ -356,11 +382,14 @@
         {
             "dialect": {
                 "delimiter": ",",
-                 "header_rows": 2
+                "header_rows": 2
             },
             "name": "table4",
             "path": "Table4.csv",
-            "xls_sheets": [0, "Table4_DSID4.xlsx"],
+            "xls_sheets": [
+                0,
+                "Table4_DSID4.xlsx"
+            ],
             "schema": {
                 "fields": [
                     {
@@ -400,11 +429,14 @@
         {
             "dialect": {
                 "delimiter": ",",
-                 "header_rows": 2
+                "header_rows": 2
             },
             "name": "table5",
             "path": "Table5.csv",
-            "xls_sheets": [0, "Table5_DSID4.xlsx"],
+            "xls_sheets": [
+                0,
+                "Table5_DSID4.xlsx"
+            ],
             "schema": {
                 "fields": [
                     {
@@ -444,11 +476,14 @@
         {
             "dialect": {
                 "delimiter": ",",
-                 "header_rows": 2
+                "header_rows": 2
             },
             "name": "table6",
             "path": "Table6.csv",
-            "xls_sheets": [0, "Table6_DSID4.xlsx"],
+            "xls_sheets": [
+                0,
+                "Table6_DSID4.xlsx"
+            ],
             "schema": {
                 "fields": [
                     {
@@ -488,11 +523,14 @@
         {
             "dialect": {
                 "delimiter": ",",
-                 "header_rows": 2
+                "header_rows": 2
             },
             "name": "table7",
             "path": "Table7.csv",
-            "xls_sheets": [0, "Table7_DSID4.xlsx"],
+            "xls_sheets": [
+                0,
+                "Table7_DSID4.xlsx"
+            ],
             "schema": {
                 "fields": [
                     {
@@ -532,11 +570,14 @@
         {
             "dialect": {
                 "delimiter": ",",
-                 "header_rows": 2
+                "header_rows": 2
             },
             "name": "table8",
             "path": "Table8.csv",
-            "xls_sheets": [0, "Table8_DSID4.xlsx"],
+            "xls_sheets": [
+                0,
+                "Table8_DSID4.xlsx"
+            ],
             "schema": {
                 "fields": [
                     {
@@ -577,5 +618,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Dietary Supplement Ingredient Database (DSID-4),",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

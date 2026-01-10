@@ -2,11 +2,22 @@
     "archived": "zip",
     "extract_all": "True",
     "citation": "",
-    "description": "The “Soil Landscapes of Canada (SLC) Version 2.2” dataset series provides a set of geo-referenced soil areas (polygons) that are linked to attribute data found in the associated Component Table (CMP), Landscape Table (LAT), Carbon Layer Table (CLYR), and Dom/Sub File (DOM_SUB)",
+    "description": "The \u201cSoil Landscapes of Canada (SLC) Version 2.2\u201d dataset series provides a set of geo-referenced soil areas (polygons) that are linked to attribute data found in the associated Component Table (CMP), Landscape Table (LAT), Carbon Layer Table (CLYR), and Dom/Sub File (DOM_SUB)",
     "encoding": "utf-8",
     "homepage": "https://open.canada.ca/data/en/dataset/4b0ae142-9ff0-4d8f-abf5-36b2b4edd52d",
-    "keywords": ["Earth sciences", "Agriculture", "Soil taxonomy", "Soil", "Terrestrial ecosystems", "Wetlands"],
-    "licenses": [{"name": "Open Government Licence - Canada"}],
+    "keywords": [
+        "Earth sciences",
+        "Agriculture",
+        "Soil taxonomy",
+        "Soil",
+        "Terrestrial ecosystems",
+        "Wetlands"
+    ],
+    "licenses": [
+        {
+            "name": "Open Government Licence - Canada"
+        }
+    ],
     "name": "soil-landscapes-of-canada",
     "resources": [
         {
@@ -254,5 +265,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Soil Landscapes of Canada Version",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

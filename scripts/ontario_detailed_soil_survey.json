@@ -4,8 +4,14 @@
     "description": "The Ontario Detailed Soil Survey dataset series is at a scale of 1: 50 000 and consists of geo-referenced soil polygons with linkages to attribute data found in the associated Component File (CMP), Soil Names File (SNF) and Soil Layer File (SLF).",
     "encoding": "utf-8",
     "homepage": "https://open.canada.ca/data/en/dataset/a75c3d6c-354d-436d-999d-431fb3a9de79",
-    "keywords": ["Soil taxonomy"],
-    "licenses": [{"name": "Open Government Licence - Canada"}],
+    "keywords": [
+        "Soil taxonomy"
+    ],
+    "licenses": [
+        {
+            "name": "Open Government Licence - Canada"
+        }
+    ],
     "name": "ontario-detailed-soil-survey",
     "resources": [
         {
@@ -528,5 +534,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Ontario Detailed Soil Survey",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

@@ -23,5 +23,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.0.dev",
     "title": "Phylogeny and metabolic rates in mammals (Ecological Archives 2010)",
-    "version": "1.2.1"
+    "version": "1.2.3"
 }

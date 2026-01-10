@@ -1,3 +1,4 @@
+version = "1.0.1"
 # -*- coding: latin-1 -*-
 #retriever
 from pkg_resources import parse_version

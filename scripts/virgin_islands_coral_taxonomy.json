@@ -2,8 +2,24 @@
     "citation": "N/A",
     "description": "Coral Time-Series Data from St John and St Thomas Islands,  http://coralreefs.csun.edu/legal/use-policy/",
     "homepage": "http://coralreefs.csun.edu/data/data-catalogue/",
-    "keywords": [ "Virgin Islands", "Coral Reef", "Time Series", "Physical Environmental Conditions", "Scleractinia Community Ecology", "Marine environments", "Polyps", "Scleractinian Coral", "Community", "Demographics", "Ocean Acidification"],
-    "licenses": [{"name": "CC BY 4.0" }],
+    "keywords": [
+        "Virgin Islands",
+        "Coral Reef",
+        "Time Series",
+        "Physical Environmental Conditions",
+        "Scleractinia Community Ecology",
+        "Marine environments",
+        "Polyps",
+        "Scleractinian Coral",
+        "Community",
+        "Demographics",
+        "Ocean Acidification"
+    ],
+    "licenses": [
+        {
+            "name": "CC BY 4.0"
+        }
+    ],
     "name": "virgin-islands-coral-taxonomy",
     "resources": [
         {
@@ -57,5 +73,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Virgin islands coral taxonomy",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

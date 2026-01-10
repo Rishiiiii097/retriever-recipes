@@ -2,14 +2,25 @@
     "citation": "Aufdenkampe, A.K.; Newbold, J.D.; Anderson, B. A.; Richardson, D.; Damiano, S.G. (2013). Christina River Basin - Stream Suspended Sediment (1993-2012). Stroud Water Research Center.",
     "description": "The data contains the total suspended solids (TSS) and Volatile Suspended Solids (VSS) from White Clay Creek near the Stroud Water Research Center, Avondale, PA, USA",
     "homepage": "https://czo.stroudcenter.org/data/christina-river-basin-stream-suspended-sediment-1993-2012/",
-    "keywords": ["Stroud Water", "Research Center", "Christina River", "White Clay Creek"],
-    "licenses": [{"name": ""}],
+    "keywords": [
+        "Stroud Water",
+        "Research Center",
+        "Christina River",
+        "White Clay Creek"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "name": "white-clay-creek-christina-sediment",
     "resources": [
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 25
             },
             "name": "crb_suspended_sediment_1993",
@@ -41,7 +52,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 25
             },
             "name": "crb_suspended_sediment_1994",
@@ -73,7 +86,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 27
             },
             "name": "crb_suspended_sediment_1995",
@@ -113,7 +128,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 47
             },
             "name": "crb_suspended_sediment_1996",
@@ -233,7 +250,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 37
             },
             "name": "crb_suspended_sediment_1997",
@@ -313,7 +332,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 41
             },
             "name": "crb_suspended_sediment_1998",
@@ -409,7 +430,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 119
             },
             "name": "crb_suspended_sediment_1999",
@@ -489,7 +512,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 35
             },
             "name": "crb_suspended_sediment_2000",
@@ -561,7 +586,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 27
             },
             "name": "crb_suspended_sediment_2001",
@@ -601,7 +628,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 27
             },
             "name": "crb_suspended_sediment_2002",
@@ -641,7 +670,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 27
             },
             "name": "crb_suspended_sediment_2003",
@@ -681,7 +712,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 27
             },
             "name": "crb_suspended_sediment_2004",
@@ -721,7 +754,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 32
             },
             "name": "crb_suspended_sediment_2005",
@@ -781,7 +816,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 48
             },
             "name": "crb_suspended_sediment_2006",
@@ -905,7 +942,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 58
             },
             "name": "crb_suspended_sediment_2007",
@@ -1069,7 +1108,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 56
             },
             "name": "crb_suspended_sediment_2008",
@@ -1225,7 +1266,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 119
             },
             "name": "crb_suspended_sediment_2009",
@@ -1633,7 +1676,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 92
             },
             "name": "crb_suspended_sediment_2010",
@@ -1933,7 +1978,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 105
             },
             "name": "crb_suspended_sediment_2011",
@@ -2285,6 +2332,6 @@
     ],
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
-    "title": "Christina River Basin – Stream Suspended Sediment (1993-2012)",
-    "version": "1.0.2"
+    "title": "Christina River Basin \u2013 Stream Suspended Sediment (1993-2012)",
+    "version": "1.0.4"
 }

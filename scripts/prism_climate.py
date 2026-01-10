@@ -1,3 +1,4 @@
+version = "1.0.1"
 #retriever
 
 """Retriever script for direct download of PRISM climate data"""

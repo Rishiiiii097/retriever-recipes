@@ -1,9 +1,15 @@
 {
-    "citation": "Ushio M, Hsieh CH, Masuda R, Deyle RE, Ye H, Chang CW, Sugihara G, Kondoh M (2018) Fluctuating interaction entwork and time-varying stability of a natural fish community Nature 554 (7692): 360–363 doi:101038/nature25504",
+    "citation": "Ushio M, Hsieh CH, Masuda R, Deyle RE, Ye H, Chang CW, Sugihara G, Kondoh M (2018) Fluctuating interaction entwork and time-varying stability of a natural fish community Nature 554 (7692): 360\u2013363 doi:101038/nature25504",
     "description": "Fluctuating interaction network and time-varying stability of a natural fish community",
     "homepage": "https://github.com/ong8181/dynamic-stability",
-    "keywords": ["fish community"],
-    "licenses": [{"name": "MIT"}],
+    "keywords": [
+        "fish community"
+    ],
+    "licenses": [
+        {
+            "name": "MIT"
+        }
+    ],
     "name": "ushio-maizuru-fish-community",
     "resources": [
         {
@@ -107,5 +113,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Maizuru Bay fish community",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

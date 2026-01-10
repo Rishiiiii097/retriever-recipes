@@ -2,8 +2,17 @@
     "citation": "Sweeney, B.; Funk, D.; Newbold, J. D.; Kaplan, L. A.; Damiano, S. G.; Kline, F.; West, H.(2013). Christina River Basin - Stream Water Temperatures (2007-2012). Stroud Water Research Center.",
     "description": "Stream Temperature data collected by Stroud Water Research Center",
     "homepage": "https://czo.stroudcenter.org/data/christina-river-basin-stream-water-temperatures-2007-2012/",
-    "keywords": ["strem temperature", "Stroud Water Research Center", "Christina River", "White Clay Creek"],
-    "licenses": [{"name": ""}],
+    "keywords": [
+        "strem temperature",
+        "Stroud Water Research Center",
+        "Christina River",
+        "White Clay Creek"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "encoding": "latin-1",
     "name": "white-clay-creek-christina-temperatures",
     "resources": [
@@ -232,6 +241,6 @@
     ],
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
-    "title": "Christina River Basin – Stream Water Temperatures (2007-2014)",
-    "version": "1.0.0"
+    "title": "Christina River Basin \u2013 Stream Water Temperatures (2007-2014)",
+    "version": "1.0.2"
 }

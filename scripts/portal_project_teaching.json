@@ -3,7 +3,13 @@
     "description": "The Portal Project Teaching Database is a simplified version of the Portal Project Database designed for teaching",
     "encoding": "utf-8",
     "homepage": "https://figshare.com/articles/Portal_Project_Teaching_Database/1314459",
-    "keywords": ["mammals", "desert", "time-series", "experimental", "observational"],
+    "keywords": [
+        "mammals",
+        "desert",
+        "time-series",
+        "experimental",
+        "observational"
+    ],
     "licenses": [],
     "name": "portal-project-teaching",
     "resources": [
@@ -13,7 +19,10 @@
             },
             "name": "species",
             "path": "species.csv",
-            "sqlite_data": ["species","portal_project.sqlite"],
+            "sqlite_data": [
+                "species",
+                "portal_project.sqlite"
+            ],
             "schema": {
                 "fields": [
                     {
@@ -46,7 +55,10 @@
             },
             "name": "plots",
             "path": "plots.csv",
-            "sqlite_data": ["plots","portal_project.sqlite"],
+            "sqlite_data": [
+                "plots",
+                "portal_project.sqlite"
+            ],
             "schema": {
                 "fields": [
                     {
@@ -73,7 +85,10 @@
             },
             "name": "surveys",
             "path": "surveys.csv",
-            "sqlite_data": ["surveys","portal_project.sqlite"],
+            "sqlite_data": [
+                "surveys",
+                "portal_project.sqlite"
+            ],
             "schema": {
                 "fields": [
                     {
@@ -122,5 +137,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Portal Project Teaching",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

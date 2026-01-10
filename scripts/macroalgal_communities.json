@@ -13,6 +13,6 @@
     ],
     "retriever": "True",
     "retriever_minimum_version": "2.0.0-dev",
-    "version": "2.0.0",
+    "version": "2.0.2",
     "title": "species data on densities and percent cover in the 60 experimental plots from 1996 to 2002"
 }

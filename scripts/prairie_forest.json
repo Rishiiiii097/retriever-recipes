@@ -1424,9 +1424,8 @@
             "url": "https://foster.ku.edu/sites/foster.ku.edu/files/files/E2%20Plant%20Species%20Composition%206%2016.csv"
         }
     ],
-
     "retriever": "True",
     "retriever_minimum_version": "2.0.dev",
     "title": "Prairie-forest ecotone of eastern Kansas/Foster Lab",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

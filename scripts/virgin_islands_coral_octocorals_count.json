@@ -3,16 +3,28 @@
     "description": "These data describe coral reef community structure by density based on the analysis of color photographs along the south coast of St. John from as early as 1987, http://coralreefs.csun.edu/legal/use-policy/",
     "homepage": "http://coralreefs.csun.edu/data/data-catalogue/",
     "keywords": [
-        "Virgin Islands", "Coral Reef", 
-        "Time Series", "Corals", "Populations",
-        "Carbonate rocks", "Coral Reefs", 
-        "Marine environments", "Polyps", 
-        "Scleractinian Coral", "Community",
-         "Demographics", "Octocorallia", 
-         "Octocorallia Coral", "Ocean Acidification", 
-         "Population and Community Dynamics"
+        "Virgin Islands",
+        "Coral Reef",
+        "Time Series",
+        "Corals",
+        "Populations",
+        "Carbonate rocks",
+        "Coral Reefs",
+        "Marine environments",
+        "Polyps",
+        "Scleractinian Coral",
+        "Community",
+        "Demographics",
+        "Octocorallia",
+        "Octocorallia Coral",
+        "Ocean Acidification",
+        "Population and Community Dynamics"
     ],
-    "licenses": [{"name": "CC BY 4.0"}],
+    "licenses": [
+        {
+            "name": "CC BY 4.0"
+        }
+    ],
     "name": "virgin-islands-coral-octocorals-count",
     "resources": [
         {
@@ -250,5 +262,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Virgin Islands National Park: Population Dynamics of Octocorals",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

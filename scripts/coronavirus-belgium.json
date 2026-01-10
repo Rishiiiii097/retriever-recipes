@@ -2,8 +2,17 @@
     "citation": "",
     "description": "Dataset of COVID-19 in Belgium",
     "homepage": "https://epistat.wiv-isp.be/covid/",
-    "keywords": ["Belgium", "Coronavirus", "Covid-19", "Data Science"],
-    "licenses": [{"name": ""}],
+    "keywords": [
+        "Belgium",
+        "Coronavirus",
+        "Covid-19",
+        "Data Science"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "encoding": "latin-1",
     "name": "coronavirus-belgium",
     "resources": [
@@ -307,5 +316,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "coronavirus-belgium",
-    "version": "2.0.0"
+    "version": "2.0.2"
 }

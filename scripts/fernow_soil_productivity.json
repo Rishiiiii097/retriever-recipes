@@ -2,18 +2,32 @@
     "citation": "",
     "description": "Fernow experimental Forest, LTREB, Soil Productivity, See Data policy",
     "homepage": "http://www.as.wvu.edu/fernow/data.html",
-    "keywords": ["Watersheds", "LTREB", "Forest Ecosystems", "Soil Chemistry"],
-    "licenses": [{"name": ""}],
+    "keywords": [
+        "Watersheds",
+        "LTREB",
+        "Forest Ecosystems",
+        "Soil Chemistry"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "name": "fernow-soil-productivity",
     "resources": [
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": [" "],
+                "missingValues": [
+                    " "
+                ],
                 "header_rows": 6
             },
             "name": "ltsp_tree_inventory_data",
-            "xls_sheets": [3, "LTSP Tree Inventory 2009.xlsx"],
+            "xls_sheets": [
+                3,
+                "LTSP Tree Inventory 2009.xlsx"
+            ],
             "path": "ltsp_tree_inventory_2009_data.csv",
             "schema": {
                 "fields": [
@@ -84,7 +98,10 @@
                 "header_rows": 6
             },
             "name": "tree_inventory_sample_square_areas",
-            "xls_sheets": [4, "LTSP Tree Inventory 2009.xlsx"],
+            "xls_sheets": [
+                4,
+                "LTSP Tree Inventory 2009.xlsx"
+            ],
             "path": "tree_inventory_sample_square_areas.csv",
             "schema": {
                 "fields": [
@@ -152,7 +169,10 @@
             },
             "name": "ltsp_damage_assessment_data",
             "path": "ltsp_damage_assessment_data.csv",
-            "xls_sheets": [3, "LTSP Damage assessment 2011.xlsx"],
+            "xls_sheets": [
+                3,
+                "LTSP Damage assessment 2011.xlsx"
+            ],
             "schema": {
                 "fields": [
                     {
@@ -229,7 +249,10 @@
                 "header_rows": 7
             },
             "name": "ltsp_damage_qualitative_cover",
-            "xls_sheets": [4, "LTSP Damage assessment 2011.xlsx"],
+            "xls_sheets": [
+                4,
+                "LTSP Damage assessment 2011.xlsx"
+            ],
             "path": "ltsp_damage_qualitative_cover.csv",
             "schema": {
                 "fields": [
@@ -269,7 +292,10 @@
                 "header_rows": 7
             },
             "name": "ltsp_lysimeter_chemistry_data",
-            "xls_sheets": [2, "LTSP Lysimeter Chemistry Data 1996 to 2010.xlsx"],
+            "xls_sheets": [
+                2,
+                "LTSP Lysimeter Chemistry Data 1996 to 2010.xlsx"
+            ],
             "path": "ltsp_lysimeter_chemistry_data.csv",
             "citation": "  Adams, M.B. 2015. Fernow Experimental Forest LTSP Lysimeter Chemistry Data, 1996-2010. ",
             "schema": {
@@ -409,5 +435,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Long-Term Soil Productivity (LTSP) Experiment, Fernow experimental Forest, LTREB",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

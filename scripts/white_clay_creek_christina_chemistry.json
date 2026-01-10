@@ -2,14 +2,25 @@
     "citation": "Kaplan, L. A.; Newbold, J. D.; Aufdenkampe, A. K.; Anderson, B. A.; Damiano, S.G. (2013). Christina River Basin - Stream Water Chemistry (1977-2010). Stroud Water Research Center.",
     "description": "Stream Chemistry data collected by Stroud Water Research Center",
     "homepage": "FILL",
-    "keywords": ["stream chemistry", "Stroud Water Research Center", "Christina River", "White Clay Creek"],
-    "licenses": [{"name": ""}],
+    "keywords": [
+        "stream chemistry",
+        "Stroud Water Research Center",
+        "Christina River",
+        "White Clay Creek"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "name": "white-clay-creek-christina-chemistry",
     "resources": [
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 83
             },
             "name": "czo_crb_wcc_2010_chem_grab",
@@ -261,7 +272,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 83
             },
             "name": "czo_crb_wcc_2012_chem_auto",
@@ -513,7 +526,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 75
             },
             "name": "czo_crb_wcc_chem_grab_2008",
@@ -733,7 +748,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 83
             },
             "name": "czo_crb_wcc_2011_chem_auto",
@@ -986,7 +1003,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 83
             },
             "name": "czo_crb_wcc_2009_chem_grab",
@@ -1238,7 +1257,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 75
             },
             "name": "czo_crb_wcc_chem_auto_2008",
@@ -1458,8 +1479,10 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
-                "header_rows":75
+                "missingValues": [
+                    "-9999"
+                ],
+                "header_rows": 75
             },
             "name": "czo_crb_wcc_chem_auto_2006",
             "path": "CZO_CRB_WCC_CHEM_AUTO_2006.csv",
@@ -1679,7 +1702,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 75
             },
             "name": "czo_crb_wcc_chem_auto_2007",
@@ -1899,7 +1924,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 75
             },
             "name": "czo_crb_wcc_chem_auto_2005",
@@ -2119,7 +2146,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 75
             },
             "name": "czo_crb_wcc_chem_auto_2004",
@@ -2339,7 +2368,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 75
             },
             "name": "czo_crb_wcc_chem_auto_2001",
@@ -2559,7 +2590,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 83
             },
             "name": "czo_crb_wcc_2009_chem_auto",
@@ -2811,7 +2844,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 75
             },
             "name": "czo_crb_wcc_chem_auto_2003",
@@ -3031,7 +3066,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 75
             },
             "name": "czo_crb_wcc_chem_auto_2002",
@@ -3251,7 +3288,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 83
             },
             "name": "czo_crb_wcc_2010_chem_auto",
@@ -3503,7 +3542,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 75
             },
             "name": "czo_crb_wcc_chem_grab_2007",
@@ -3723,7 +3764,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 83
             },
             "name": "czo_crb_wcc_2012_chem_grab",
@@ -3976,7 +4019,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 75
             },
             "name": "czo_crb_wcc_chem_grab_2006",
@@ -4196,7 +4241,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 75
             },
             "name": "czo_crb_wcc_chem_grab_2004",
@@ -4416,7 +4463,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 75
             },
             "name": "czo_crb_wcc_chem_grab_2005",
@@ -4636,7 +4685,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 75
             },
             "name": "czo_crb_wcc_chem_grab_2001",
@@ -4860,7 +4911,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 75
             },
             "name": "czo_crb_wcc_chem_grab_2002",
@@ -5084,7 +5137,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 83
             },
             "name": "czo_crb_wcc_2011_chem_grab",
@@ -5336,7 +5391,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 75
             },
             "name": "czo_crb_wcc_chem_grab_2003",
@@ -5561,5 +5618,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Christina River Basin - Stream Water Chemistry (1977-2017)",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

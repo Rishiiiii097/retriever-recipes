@@ -1,11 +1,24 @@
 {
-    "citation": "Robert Lee, “Morrill Act of 1862 Indigenous Land Parcels Database,” High Country News, March 2020.",
+    "citation": "Robert Lee, \u201cMorrill Act of 1862 Indigenous Land Parcels Database,\u201d High Country News, March 2020.",
     "description": "Expropriated Indigenous land by land grant university system.",
     "encoding": "latin-1",
     "homepage": "https://github.com/HCN-Digital-Projects/landgrabu-data",
-    "keywords": ["Indigenous land", "United States", "grant universities", "Tribal", "tribal nations", "Land Grab Universities"],
-    "license": [{"name": "Open Data Commons Open Database License (ODbL) v1.0"},
-                {"name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)"} ],
+    "keywords": [
+        "Indigenous land",
+        "United States",
+        "grant universities",
+        "Tribal",
+        "tribal nations",
+        "Land Grab Universities"
+    ],
+    "license": [
+        {
+            "name": "Open Data Commons Open Database License (ODbL) v1.0"
+        },
+        {
+            "name": "Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)"
+        }
+    ],
     "name": "land-grab-universities",
     "resources": [
         {
@@ -323,7 +336,10 @@
                 "delimiter": ","
             },
             "name": "lg_state_treaty_list",
-            "xls_sheets": [2, "Summaries_Uni_State_Treaty_Tribe.xlsx"],
+            "xls_sheets": [
+                2,
+                "Summaries_Uni_State_Treaty_Tribe.xlsx"
+            ],
             "path": "LG_State_Treaty_List.csv",
             "schema": {
                 "fields": [
@@ -409,7 +425,10 @@
                 "delimiter": ","
             },
             "name": "loc_state_sums",
-            "xls_sheets": [1, "Summaries_Uni_State_Treaty_Tribe.xlsx"],
+            "xls_sheets": [
+                1,
+                "Summaries_Uni_State_Treaty_Tribe.xlsx"
+            ],
             "path": "Loc_State_Sums.csv",
             "schema": {
                 "fields": [
@@ -450,7 +469,10 @@
                 "delimiter": ","
             },
             "name": "ceded_by_single_name",
-            "xls_sheets": [3, "Summaries_Uni_State_Treaty_Tribe.xlsx"],
+            "xls_sheets": [
+                3,
+                "Summaries_Uni_State_Treaty_Tribe.xlsx"
+            ],
             "path": "ceded_by_single_name.csv",
             "schema": {
                 "fields": [
@@ -888,7 +910,10 @@
                 "do_not_bulk_insert": "True"
             },
             "name": "university_summary",
-            "xls_sheets": [0, "Summaries_Uni_State_Treaty_Tribe.xlsx"],
+            "xls_sheets": [
+                0,
+                "Summaries_Uni_State_Treaty_Tribe.xlsx"
+            ],
             "path": "University_Summary.csv",
             "schema": {
                 "fields": [
@@ -978,5 +1003,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Land Grab Universities",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

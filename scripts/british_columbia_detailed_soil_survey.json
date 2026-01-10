@@ -4,8 +4,14 @@
     "description": "The British Columbia Detailed Soil Survey dataset series at a scale of 1:100 000 consists of geo-referenced soil polygons with linkages to attribute data found in the associated Component File (CMP), Soil Names File (SNF) and Soil Layer File (SLF).",
     "encoding": "utf-8",
     "homepage": "https://open.canada.ca/data/en/dataset/adf4d26a-9fc0-44c9-ba38-620531ca0dbe",
-    "keywords": ["Soil taxonomy"],
-    "licenses": [{"name": "Open Government Licence - Canada"}],
+    "keywords": [
+        "Soil taxonomy"
+    ],
+    "licenses": [
+        {
+            "name": "Open Government Licence - Canada"
+        }
+    ],
     "name": "british-columbia-detailed-soil-survey",
     "resources": [
         {
@@ -515,5 +521,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "British Columbia Detailed Soil Survey",
-    "version": "1.0.1"
+    "version": "1.0.3"
 }

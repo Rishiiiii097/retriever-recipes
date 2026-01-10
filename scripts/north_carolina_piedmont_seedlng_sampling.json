@@ -3,8 +3,16 @@
     "citation": "",
     "description": "The data shows the Seedling and Sapling Plots information from North Carolina Piedmont Forest LTREB Project",
     "homepage": "http://labs.bio.unc.edu/Peet/PEL/df.htm",
-    "keywords": ["North Carolina", "Forest", "tree"],
-    "licenses": [{"name": ""}],
+    "keywords": [
+        "North Carolina",
+        "Forest",
+        "tree"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "name": "north-carolina-piedmont_seedlng_sampling",
     "resources": [
         {
@@ -771,5 +779,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "The North Carolina Piedmont Forest LTREB Project, Seedling and Sapling Plots",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

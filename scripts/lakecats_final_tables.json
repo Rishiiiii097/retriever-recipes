@@ -9,7 +9,11 @@
         "waterbodies"
     ],
     "name": "lakecats-final-tables",
-    "licenses": [{"name": ""}],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "resources": [
         {
             "dialect": {
@@ -20,45 +24,45 @@
             "path": "AgMidHiSlopes.csv",
             "schema": {
                 "fields": [
-                {
-                    "name": "COMID",
-                    "type": "Double"
+                    {
+                        "name": "COMID",
+                        "type": "Double"
                     },
                     {
-                    "name": "CatAreaSqKm",
-                    "type": "Double"
+                        "name": "CatAreaSqKm",
+                        "type": "Double"
                     },
                     {
-                    "name": "WsAreaSqKm",
-                    "type": "Double"
+                        "name": "WsAreaSqKm",
+                        "type": "Double"
                     },
                     {
-                    "name": "CatPctFull",
-                    "type": "Double"
+                        "name": "CatPctFull",
+                        "type": "Double"
                     },
                     {
-                    "name": "WsPctFull",
-                    "type": "Double"
+                        "name": "WsPctFull",
+                        "type": "Double"
                     },
                     {
-                    "name": "inStreamCat",
-                    "type": "Double"
+                        "name": "inStreamCat",
+                        "type": "Double"
                     },
                     {
-                    "name": "PctAg2006Slp20Cat",
-                    "type": "Double"
+                        "name": "PctAg2006Slp20Cat",
+                        "type": "Double"
                     },
                     {
-                    "name": "PctAg2006Slp10Cat",
-                    "type": "Double"
+                        "name": "PctAg2006Slp10Cat",
+                        "type": "Double"
                     },
                     {
-                    "name": "PctAg2006Slp20Ws",
-                    "type": "Double"
+                        "name": "PctAg2006Slp20Ws",
+                        "type": "Double"
                     },
                     {
-                    "name": "PctAg2006Slp10Ws",
-                    "type": "Double"
+                        "name": "PctAg2006Slp10Ws",
+                        "type": "Double"
                     }
                 ]
             },
@@ -169,7 +173,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/BFI.zip"
-
         },
         {
             "dialect": {
@@ -215,7 +218,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/CanalsDitches.zip"
-
         },
         {
             "dialect": {
@@ -261,7 +263,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/CoalMines.zip"
-
         },
         {
             "dialect": {
@@ -323,7 +324,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/Dams.zip"
-
         },
         {
             "dialect": {
@@ -369,7 +369,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/Elevation.zip"
-
         },
         {
             "dialect": {
@@ -431,7 +430,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/EPA_FRS.zip"
-
         },
         {
             "dialect": {
@@ -557,7 +555,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/FirePerimeters.zip"
-
         },
         {
             "dialect": {
@@ -699,7 +696,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/ForestLossByYear0013.zip"
-
         },
         {
             "dialect": {
@@ -809,7 +805,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/GeoChemPhys1.zip"
-
         },
         {
             "dialect": {
@@ -855,7 +850,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/GeoChemPhys2.zip"
-
         },
         {
             "dialect": {
@@ -901,7 +895,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/GeoChemPhys3.zip"
-
         },
         {
             "dialect": {
@@ -947,7 +940,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/GeoChemPhys4.zip"
-
         },
         {
             "dialect": {
@@ -993,7 +985,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/ImperviousSurfaces2006.zip"
-
         },
         {
             "dialect": {
@@ -1039,7 +1030,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/ImperviousSurfaces2011.zip"
-
         },
         {
             "dialect": {
@@ -1093,7 +1083,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/Kffact.zip"
-
         },
         {
             "dialect": {
@@ -1275,7 +1264,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/Lithology.zip"
-
         },
         {
             "dialect": {
@@ -1382,7 +1370,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/NABD.zip"
-
         },
         {
             "dialect": {
@@ -1452,7 +1439,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/NADP.zip"
-
         },
         {
             "dialect": {
@@ -1618,7 +1604,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/NLCD2006.zip"
-
         },
         {
             "dialect": {
@@ -1784,7 +1769,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/NLCD2011.zip"
-
         },
         {
             "dialect": {
@@ -1830,7 +1814,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/NonAgIntrodManagVeg.zip"
-
         },
         {
             "dialect": {
@@ -1876,7 +1859,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/Pesticides97.zip"
-
         },
         {
             "dialect": {
@@ -1946,7 +1928,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/PRISM_0809.zip"
-
         },
         {
             "dialect": {
@@ -2016,7 +1997,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/PRISM_1981_2010.zip"
-
         },
         {
             "dialect": {
@@ -2062,7 +2042,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/RoadDensity.zip"
-
         },
         {
             "dialect": {
@@ -2108,7 +2087,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/RoadStreamCrossings.zip"
-
         },
         {
             "dialect": {
@@ -2154,7 +2132,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/Runoff.zip"
-
         },
         {
             "dialect": {
@@ -2208,7 +2185,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/STATSGO_Set1.zip"
-
         },
         {
             "dialect": {
@@ -2262,7 +2238,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/STATSGO_Set2.zip"
-
         },
         {
             "dialect": {
@@ -2316,7 +2291,6 @@
                 ]
             },
             "url": "ftp://newftp.epa.gov/EPADataCommons/ORD/NHDPlusLandscapeAttributes/LakeCat/FinalTables/USCensus2010.zip"
-
         },
         {
             "dialect": {
@@ -2366,5 +2340,5 @@
     ],
     "retriever_minimum_version": "2.1.dev",
     "title": "The LakeCat Dataset",
-    "version": "2.0.0"
+    "version": "2.0.2"
 }

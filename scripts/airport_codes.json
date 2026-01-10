@@ -3,8 +3,16 @@
     "description": "Compiled dataset of airport codes from around the world",
     "encoding": "utf-8",
     "homepage": "https://datahub.io/core/airport-codes",
-    "keywords": ["airport", "airport codes", "IATA"],
-    "licenses": [{"name": "Open Data Commons Public Domain Dedication and License"}],
+    "keywords": [
+        "airport",
+        "airport codes",
+        "IATA"
+    ],
+    "licenses": [
+        {
+            "name": "Open Data Commons Public Domain Dedication and License"
+        }
+    ],
     "name": "airport-codes",
     "resources": [
         {
@@ -83,5 +91,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "IATA airport code",
-    "version": "1.1.0"
+    "version": "1.1.2"
 }

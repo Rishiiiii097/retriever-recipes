@@ -2,15 +2,25 @@
     "citation": "Karwan, D., O. Lazareva, A. Aufdenkampe (2018). Third-order White Clay Creek and Boulton Run - Climate, Stable Isotopes, Stream Water Chemistry (2011-2012), HydroShare, https://doi.org/10.4211/hs.ff7435cd22d94914ad3a674c40b229e9",
     "description": "Deuterium and Oxygen-18 measured on stream water samples collected during baseflow, stormflow conditions, time-integrated and bulk precipitation",
     "homepage": "https://www.hydroshare.org/resource/ff7435cd22d94914ad3a674c40b229e9/",
-    "keywords": ["Hydrology", "water isotopes", "White Clay Creek Watershed"],
-    "licenses": [{ "name": ""}],
+    "keywords": [
+        "Hydrology",
+        "water isotopes",
+        "White Clay Creek Watershed"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "encoding": "latin-1",
     "name": "white-clay-creek-boulton-chemistry",
     "resources": [
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"]
+                "missingValues": [
+                    "-9999"
+                ]
             },
             "name": "crb_methods",
             "path": "CRB_METHODS.csv",
@@ -33,7 +43,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"]
+                "missingValues": [
+                    "-9999"
+                ]
             },
             "name": "crb_sites",
             "path": "CRB_SITES.csv",
@@ -95,7 +107,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 29
             },
             "name": "czo_crb_wcc_karwan_stableisotope",
@@ -135,7 +149,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 27
             },
             "name": "czo_crb_boulton_precip_stableisotope",
@@ -172,6 +188,6 @@
     ],
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
-    "title": "Third-order and Upper watershed White Clay Creek and Boulton Run – Climate, Stable Isotopes, Stream Water Chemistry,Precipitation Stable Isotopes (2011-2012)",
-    "version": "1.0.0"
+    "title": "Third-order and Upper watershed White Clay Creek and Boulton Run \u2013 Climate, Stable Isotopes, Stream Water Chemistry,Precipitation Stable Isotopes (2011-2012)",
+    "version": "1.0.2"
 }

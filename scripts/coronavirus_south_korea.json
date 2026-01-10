@@ -227,7 +227,10 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": [" ","-"]
+                "missingValues": [
+                    " ",
+                    "-"
+                ]
             },
             "name": "patientinfo",
             "path": "PatientInfo.csv",
@@ -541,5 +544,5 @@
     "data_source": "dataset",
     "retriever_minimum_version": "2.1.0",
     "title": "DS4C: Data Science for COVID-19 in South Korea",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

@@ -5,14 +5,18 @@
     "format": "vector",
     "spatial_ref": "4326",
     "citation": "Hall B. 2017. Historical GIS Data for Harvard Forest Properties from 1908 to Present. Harvard Forest Data Archive: HF110.",
-    "license": [{"name": "CC BY-ND"}],
+    "license": [
+        {
+            "name": "CC BY-ND"
+        }
+    ],
     "driver_name": "ESRI Shapefile",
     "keywords": [
         "harvard forest",
         "spatial-data"
     ],
     "ref": "http://harvardforest.fas.harvard.edu/",
-    "version": "2.0.0",
+    "version": "2.0.2",
     "retriever_minimum_version": "2.1.dev",
     "extract_all": "True",
     "archived": "zip",

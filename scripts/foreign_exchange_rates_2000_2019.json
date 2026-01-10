@@ -16,7 +16,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["ND"]
+                "missingValues": [
+                    "ND"
+                ]
             },
             "name": "foreign_exchange_rates_2000_2019",
             "path": "Foreign_Exchange_Rates.csv",
@@ -125,5 +127,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Foreign Exchange rates for 2000 to 2019",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

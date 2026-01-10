@@ -56,5 +56,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.0.dev",
     "title": "Abalone Age and Size Data",
-    "version": "1.2.2"
+    "version": "1.2.5"
 }

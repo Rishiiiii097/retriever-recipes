@@ -3,8 +3,8 @@
     "description": "Two datasets are included, related to red and white vinho verde wine samples, from the north of Portugal. The goal is to model wine quality based on physicochemical tests",
     "homepage": "Modeling wine preferences by data mining from physicochemical properties. In Decision Support Systems, Elsevier, 47(4):547-553, 2009.http://archive.ics.uci.edu/ml/datasets/Wine+Quality",
     "keywords": [
-	"wine",
-	"alcohol"
+        "wine",
+        "alcohol"
     ],
     "name": "wine-quality",
     "resources": [
@@ -130,5 +130,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.0.dev",
     "title": "Wine Quality",
-    "version": "1.1.2"
+    "version": "1.1.4"
 }

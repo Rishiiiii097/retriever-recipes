@@ -4,7 +4,7 @@
     "homepage": "https://figshare.com/collections/Percentage_leaf_herbivory_across_vascular_plant_species/3306585",
     "keywords": [
         "plants",
-	"literature-compilation"
+        "literature-compilation"
     ],
     "encoding": "latin-1",
     "name": "leaf-herbivory",
@@ -19,5 +19,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.0.dev",
     "title": "Percentage leaf herbivory across vascular plant species",
-    "version": "1.2.2"
+    "version": "1.2.4"
 }

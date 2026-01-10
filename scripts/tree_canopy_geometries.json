@@ -1,5 +1,5 @@
 {
-    "citation": "Hervé Sinoquet, Sylvain Pincebourde, Boris Adam, Nicolas Donès, Jessada Phattaralerphong, Didier Combes, Stéphane Ploquin, Krissada Sangsing, Poonpipope Kasemsap, Sornprach Thanisawanyangkura, Géraldine Groussier-Bout, and Jérôme Casas. 2009. 3-D maps of tree canopy geometries at leaf scale. Ecology 90:283",
+    "citation": "Herv\u00e9 Sinoquet, Sylvain Pincebourde, Boris Adam, Nicolas Don\u00e8s, Jessada Phattaralerphong, Didier Combes, St\u00e9phane Ploquin, Krissada Sangsing, Poonpipope Kasemsap, Sornprach Thanisawanyangkura, G\u00e9raldine Groussier-Bout, and J\u00e9r\u00f4me Casas. 2009. 3-D maps of tree canopy geometries at leaf scale. Ecology 90:283",
     "description": "This data set reports the three-dimensional geometry of a set of fruit and rubber trees at the leaf scale",
     "homepage": "https://figshare.com/articles/Data_Paper_Data_Paper/3530507",
     "keywords": [
@@ -46,6 +46,6 @@
     ],
     "retriever": "True",
     "retriever_minimum_version": "2.0.0-dev",
-    "version": "1.0.1",
+    "version": "1.0.3",
     "title": "3-D maps of tree canopy geometries at leaf scale"
 }

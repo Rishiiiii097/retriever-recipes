@@ -7,7 +7,11 @@
         "observational"
     ],
     "name": "butterfly-population-network",
-    "licenses": [{"name": "CC0-1.0"}],
+    "licenses": [
+        {
+            "name": "CC0-1.0"
+        }
+    ],
     "resources": [
         {
             "dialect": {
@@ -53,5 +57,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.0.dev",
     "title": "Spatial Population Data Alpine Butterfly - Matter et al 2014",
-    "version": "1.2.2"
+    "version": "1.2.4"
 }

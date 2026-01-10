@@ -3,8 +3,24 @@
     "citation": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, 2019. fdc.nal.usda.gov",
     "description": "The data provides a list of nutrient and food component values that are derived from analyses, calculations, and the published literature.",
     "homepage": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/database-links/",
-    "keywords": ["chemical analysis", " food", " FoodData Central", " agricultural", " MAFCL", " Food Surveys", "  Dietary Supplement ", "Diet", " USDA NHANES", " nutrition", " health"],
-    "licenses": [{"name": "" }],
+    "keywords": [
+        "chemical analysis",
+        " food",
+        " FoodData Central",
+        " agricultural",
+        " MAFCL",
+        " Food Surveys",
+        "  Dietary Supplement ",
+        "Diet",
+        " USDA NHANES",
+        " nutrition",
+        " health"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "name": "usda-mafcl-fooddatacenteral-srlegacy",
     "resources": [
         {
@@ -342,5 +358,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "National Nutrient Database for Standard Reference Legacy Release (SR Legacy)",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

@@ -2,8 +2,16 @@
     "citation": "",
     "description": "The data between 1931 and 1947 permanent sample plots (PSPs) with individually numbered trees were established in the Duke Forest",
     "homepage": "http://labs.bio.unc.edu/Peet/PEL/df.htm",
-    "keywords": ["North Carolina", "Forest", "tree"],
-    "licenses": [{"name": ""}],
+    "keywords": [
+        "North Carolina",
+        "Forest",
+        "tree"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "name": "north-carolina-piedmont-permanent-plots",
     "encoding": "latin-1",
     "resources": [
@@ -5611,5 +5619,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "The North Carolina Piedmont Forest LTREB Project, Permanent sample plots",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

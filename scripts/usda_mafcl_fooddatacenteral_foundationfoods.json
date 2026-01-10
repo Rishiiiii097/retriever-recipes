@@ -3,8 +3,24 @@
     "citation": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, 2019. fdc.nal.usda.gov",
     "description": "The data includes nutrient and food component values on a diverse range of ingredient and commodity foods.",
     "homepage": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/database-links/",
-    "keywords": ["chemical analysis", " food", " FoodData Central", " agricultural", " MAFCL", " Food Surveys", "  Dietary Supplement ", "Diet", " USDA NHANES", " nutrition", " health"],
-    "licenses": [{"name": "" }],
+    "keywords": [
+        "chemical analysis",
+        " food",
+        " FoodData Central",
+        " agricultural",
+        " MAFCL",
+        " Food Surveys",
+        "  Dietary Supplement ",
+        "Diet",
+        " USDA NHANES",
+        " nutrition",
+        " health"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "name": "usda-mafcl-fooddatacenteral-foundationfoods",
     "resources": [
         {
@@ -34,7 +50,7 @@
                     }
                 ]
             },
-           "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
         },
         {
             "dialect": {
@@ -55,7 +71,7 @@
                     }
                 ]
             },
-           "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
         },
         {
             "dialect": {
@@ -94,7 +110,7 @@
                     }
                 ]
             },
-           "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
         },
         {
             "dialect": {
@@ -170,7 +186,7 @@
                     }
                 ]
             },
-           "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
         },
         {
             "dialect": {
@@ -196,7 +212,7 @@
                     }
                 ]
             },
-           "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
         },
         {
             "dialect": {
@@ -223,7 +239,7 @@
                     }
                 ]
             },
-           "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
         },
         {
             "dialect": {
@@ -253,7 +269,7 @@
                     }
                 ]
             },
-           "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
         },
         {
             "dialect": {
@@ -275,7 +291,7 @@
                     }
                 ]
             },
-           "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
         },
         {
             "dialect": {
@@ -311,7 +327,7 @@
                     }
                 ]
             },
-           "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
         },
         {
             "dialect": {
@@ -369,7 +385,7 @@
                     }
                 ]
             },
-           "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
         },
         {
             "dialect": {
@@ -386,7 +402,7 @@
                     }
                 ]
             },
-           "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
         },
         {
             "dialect": {
@@ -451,7 +467,7 @@
                     }
                 ]
             },
-           "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
         },
         {
             "dialect": {
@@ -488,7 +504,7 @@
                     }
                 ]
             },
-           "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
         },
         {
             "dialect": {
@@ -509,7 +525,7 @@
                     }
                 ]
             },
-           "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
         },
         {
             "dialect": {
@@ -530,7 +546,7 @@
                     }
                 ]
             },
-           "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
         },
         {
             "dialect": {
@@ -551,7 +567,7 @@
                     }
                 ]
             },
-           "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
         },
         {
             "dialect": {
@@ -610,7 +626,7 @@
                     }
                 ]
             },
-           "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
         },
         {
             "dialect": {
@@ -657,11 +673,11 @@
                     }
                 ]
             },
-           "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
+            "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2019-12-17.zip"
         }
     ],
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Foundation Foods",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

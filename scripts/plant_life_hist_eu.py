@@ -1,3 +1,4 @@
+version = "1.0.1"
 #retriever
 """Data Retriever script LEDA dataset"""
 from builtins import str

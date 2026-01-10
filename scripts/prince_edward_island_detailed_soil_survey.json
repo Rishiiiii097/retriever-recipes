@@ -4,8 +4,14 @@
     "description": "The Prince Edward Island Detailed Soil Survey is a dataset series describing the spatial distribution of soils and associated landscapes in the Canadian province of Prince Edward Island.",
     "encoding": "utf-8",
     "homepage": "https://open.canada.ca/data/en/dataset/3adcf032-7fdb-4301-8d8e-ebf0e0f06e68",
-    "keywords": ["Soil taxonomy"],
-    "licenses": [{"name": "Open Government Licence - Canada"}],
+    "keywords": [
+        "Soil taxonomy"
+    ],
+    "licenses": [
+        {
+            "name": "Open Government Licence - Canada"
+        }
+    ],
     "name": "prince-edward-island-detailed-soil-survey",
     "resources": [
         {
@@ -440,5 +446,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Prince Edward Island Detailed Soil Survey",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

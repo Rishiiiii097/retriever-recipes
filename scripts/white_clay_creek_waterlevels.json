@@ -2,14 +2,26 @@
     "citation": "Well Water Level data collected by Stroud Water Research Center",
     "description": "Well Water Level data collected by Stroud Water Research Center",
     "homepage": "https://czo.stroudcenter.org/data/white-clay-creek-well-water-levels-1988-2012/",
-    "keywords": ["Christina River", "White Clay Creek", "Groundwater", "Stroud Water Research Center", "well"],
-    "licenses": [{ "name": ""}],
+    "keywords": [
+        "Christina River",
+        "White Clay Creek",
+        "Groundwater",
+        "Stroud Water Research Center",
+        "well"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "name": "white-clay-creek-waterlevels",
     "resources": [
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 2
             },
             "name": "crb_well_waterlevel_1988_2008",
@@ -41,7 +53,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 2
             },
             "name": "crb_well_waterlevel_2009",
@@ -73,7 +87,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 2
             },
             "name": "crb_well_waterlevel_2010",
@@ -105,7 +121,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 2
             },
             "name": "crb_well_waterlevel_2011",
@@ -137,7 +155,9 @@
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": ["-9999"],
+                "missingValues": [
+                    "-9999"
+                ],
                 "header_rows": 2
             },
             "name": "crb_well_waterlevel_2012",
@@ -169,6 +189,6 @@
     ],
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
-    "title": "White Clay Creek – Well Water Levels (1988-2012)",
-    "version": "1.0.0"
+    "title": "White Clay Creek \u2013 Well Water Levels (1988-2012)",
+    "version": "1.0.2"
 }

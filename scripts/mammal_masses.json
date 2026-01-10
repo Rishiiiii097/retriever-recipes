@@ -8,13 +8,17 @@
         "size"
     ],
     "name": "mammal-masses",
-    "licenses": [{"name": "CC0-1.0"}],
+    "licenses": [
+        {
+            "name": "CC0-1.0"
+        }
+    ],
     "resources": [
         {
             "dialect": {
                 "missingValues": [
                     -999
-                ], 
+                ],
                 "header_rows": 0
             },
             "name": "MammalMasses",
@@ -74,5 +78,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.0.dev",
     "title": "Masses of Mammals (Smith et al. 2003)",
-    "version": "1.3.2"
+    "version": "1.3.4"
 }

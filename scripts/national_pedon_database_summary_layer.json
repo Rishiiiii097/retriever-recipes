@@ -4,8 +4,18 @@
     "description": "The National Pedon Database Summary Layer is a limited, vetted dataset of eight tables containing over a hundred soil properties. Additionally, the National Pedon Database Summary layer is only a subset of the information contained within the National Pedon Database holdings (NPDB)",
     "encoding": "utf-8",
     "homepage": "https://open.canada.ca/data/en/dataset/6457fad6-b6f5-47a3-9bd1-ad14aea4b9e0",
-    "keywords": ["Geographic data", "Agriculture", "Land management", "Rural environment", "Geographic information systems"],
-    "licenses": [{"name": "Open Government Licence - Canada"}],
+    "keywords": [
+        "Geographic data",
+        "Agriculture",
+        "Land management",
+        "Rural environment",
+        "Geographic information systems"
+    ],
+    "licenses": [
+        {
+            "name": "Open Government Licence - Canada"
+        }
+    ],
     "name": "national-pedon-database-summary-layer",
     "resources": [
         {
@@ -774,5 +784,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "National Pedon Database Summary Layer",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

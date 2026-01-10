@@ -1,10 +1,16 @@
 {
     "citation": "Augusto Herrmann, Transparency and Open Data Portals of Brazilian states and municipalities, (2017), GitHub repository, https://github.com/augusto-herrmann/transparencia-dados-abertos-brasil",
-    "description": "Tabelas com o levantamento de portais estaduais e municipais de transparência e dados abertos, feito originalmente por Rodrigo Klein em sua tese de doutorado na PUC/RS, em 2017",
+    "description": "Tabelas com o levantamento de portais estaduais e municipais de transpar\u00eancia e dados abertos, feito originalmente por Rodrigo Klein em sua tese de doutorado na PUC/RS, em 2017",
     "encoding": "utf-8",
     "homepage": "https://github.com/augusto-herrmann/transparencia-dados-abertos-brasil",
-    "keywords": ["Brazil"],
-    "licenses": [{"name": "MIT"}],
+    "keywords": [
+        "Brazil"
+    ],
+    "licenses": [
+        {
+            "name": "MIT"
+        }
+    ],
     "name": "transparencia-dados-abertos-brasil",
     "resources": [
         {
@@ -42,11 +48,11 @@
                         "type": "char"
                     },
                     {
-                        "name": "município",
+                        "name": "munic\u00edpio",
                         "type": "char"
                     },
                     {
-                        "name": "população",
+                        "name": "popula\u00e7\u00e3o",
                         "type": "int"
                     },
                     {
@@ -58,7 +64,7 @@
                         "type": "char"
                     },
                     {
-                        "name": "observação",
+                        "name": "observa\u00e7\u00e3o",
                         "type": "char"
                     }
                 ]
@@ -69,5 +75,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.3.2",
     "title": "Transparency and Open Data Portals of Brazilian states and municipalities",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

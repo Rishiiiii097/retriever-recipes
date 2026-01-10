@@ -68,5 +68,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.0.dev",
     "title": "Forest fire data for Montesinho natural park in Portugal",
-    "version": "1.1.4"
+    "version": "1.1.6"
 }

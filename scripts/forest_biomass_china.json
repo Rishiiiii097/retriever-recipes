@@ -3,10 +3,10 @@
     "description": "Forest biomass data set of China which includes tree overstory components (stems, branches, leaves, and roots, among all other plant material), the understory vegetation (saplings, shrubs, herbs, and mosses), woody liana vegetation, and the necromass components of dead organic matter (litterfall, suspended branches, and dead trees).",
     "homepage": "https://figshare.com/collections/Biomass_and_its_allocation_of_Chinese_forest_ecosystems/3306930",
     "keywords": [
-	"biomass",
-	"China",
-	"climate",
-	"forest"
+        "biomass",
+        "China",
+        "climate",
+        "forest"
     ],
     "encoding": "latin-1",
     "name": "forest-biomass-china",
@@ -25,5 +25,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.0.dev",
     "title": "Biomass and Its Allocation in Chinese Forest Ecosystems (Luo, et al., 2014)",
-    "version": "1.2.2"
+    "version": "1.2.4"
 }

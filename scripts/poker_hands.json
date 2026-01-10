@@ -3,8 +3,8 @@
     "description": "A dataset used to predict poker hands",
     "homepage": "http://archive.ics.uci.edu/ml/datasets/Poker+Hand",
     "keywords": [
-	"games",
-	"poker"
+        "games",
+        "poker"
     ],
     "name": "poker-hands",
     "resources": [
@@ -122,5 +122,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.0.dev",
     "title": "Poker Hand dataset",
-    "version": "1.2.2"
+    "version": "1.2.4"
 }

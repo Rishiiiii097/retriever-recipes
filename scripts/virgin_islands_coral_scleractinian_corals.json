@@ -11,13 +11,20 @@
         "Scleractinia Community Ecology"
     ],
     "encoding": "latin-1",
-    "licenses": [{"name": "CC BY 4.0" }],
+    "licenses": [
+        {
+            "name": "CC BY 4.0"
+        }
+    ],
     "name": "virgin-islands-coral-scleractinian-corals",
     "resources": [
         {
             "dialect": {
                 "delimiter": ",",
-                "missingValues": [" ","nd"]
+                "missingValues": [
+                    " ",
+                    "nd"
+                ]
             },
             "name": "yawzi_tektite",
             "path": "CSUN_USVI_yawzi_tektite_20181007.csv",
@@ -184,5 +191,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Virgin islands coral scleractinian corals",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

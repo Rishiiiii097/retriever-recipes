@@ -4,8 +4,18 @@
     "description": "The New York Times' data files with cumulative counts of coronavirus cases in the United States",
     "encoding": "utf-8",
     "homepage": "https://github.com/nytimes/covid-19-data",
-    "keywords": ["U.S. National-Level Data", "covid", "nytimes", "new york time", "live"],
-    "licenses": [{"name": "CC BY-NC"}],
+    "keywords": [
+        "U.S. National-Level Data",
+        "covid",
+        "nytimes",
+        "new york time",
+        "live"
+    ],
+    "licenses": [
+        {
+            "name": "CC BY-NC"
+        }
+    ],
     "name": "nytimes-us-covid",
     "resources": [
         {
@@ -710,5 +720,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "The New York Times Coronavirus (Covid-19) Data in the United States",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

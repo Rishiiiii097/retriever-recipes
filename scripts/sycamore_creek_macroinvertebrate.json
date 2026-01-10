@@ -2,8 +2,21 @@
     "citation": "",
     "description": "This data shows how long-term climate variability influences the structure and function of desert streams",
     "homepage": "https://sustainability.asu.edu/caplter/data/view/knb-lter-cap.375.8/",
-    "keywords": ["biodiversity", "phoenix", "populations", "Biogeochemical Patterns", "climate", "floods", "long term", "arizona"],
-    "licenses": [{"name": ""}],
+    "keywords": [
+        "biodiversity",
+        "phoenix",
+        "populations",
+        "Biogeochemical Patterns",
+        "climate",
+        "floods",
+        "long term",
+        "arizona"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "name": "sycamore-creek-macroinvertebrate",
     "resources": [
         {
@@ -107,6 +120,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Sycamore Creek macroinvertebrate collections after flooding event",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }
-

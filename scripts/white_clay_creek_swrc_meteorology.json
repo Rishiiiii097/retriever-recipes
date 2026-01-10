@@ -2,8 +2,16 @@
     "citation": "Tsang, Y.-P., Hourly Precipitation at Stroud Water Research Center 1996-2010",
     "description": "Meteorological data collected at Stroud Water Research Center",
     "homepage": "https://czo.stroudcenter.org/data/stroud-water-research-center-precipitation-meteorology-1996-2010/",
-    "keywords": ["Precipitation", "white clay creek", "stroud water research center"],
-    "licenses": [{"name": ""}],
+    "keywords": [
+        "Precipitation",
+        "white clay creek",
+        "stroud water research center"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "name": "white-clay-creek-swrc-meteorology",
     "resources": [
         {
@@ -43,5 +51,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Stroud Water Research Center - Precipitation, Meteorology (1996-2010)",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

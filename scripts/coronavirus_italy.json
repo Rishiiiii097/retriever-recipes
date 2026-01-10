@@ -156,5 +156,5 @@
     "data_source": "dataset",
     "retriever_minimum_version": "2.1.0",
     "title": "COVID-19 in Italy",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

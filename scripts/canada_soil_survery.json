@@ -4,8 +4,23 @@
     "description": "The Canada National Soil Data",
     "encoding": "utf-8",
     "homepage": "https://open.canada.ca/data/en/dataset/6457fad6-b6f5-47a3-9bd1-ad14aea4b9e0",
-    "keywords": ["Geographic data", "Agriculture", "Land management", "Rural environment", "Geographic information systems", "Wetlands", "Soil", "Soil taxonomy", "Earth sciences", "Terrestrial ecosystems"],
-    "licenses": [{"name": "Open Government Licence - Canada"}],
+    "keywords": [
+        "Geographic data",
+        "Agriculture",
+        "Land management",
+        "Rural environment",
+        "Geographic information systems",
+        "Wetlands",
+        "Soil",
+        "Soil taxonomy",
+        "Earth sciences",
+        "Terrestrial ecosystems"
+    ],
+    "licenses": [
+        {
+            "name": "Open Government Licence - Canada"
+        }
+    ],
     "name": "canada-soil-survey",
     "resources": [
         {
@@ -4504,5 +4519,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "National Pedon Database Summary Layer",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

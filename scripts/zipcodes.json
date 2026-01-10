@@ -2,8 +2,15 @@
     "citation": "Coven, D. S., (2012). Free Zipcode Database: [Unique Zipcode | All Locations data file]. Retrieved from http://federalgovernmentzipcodes.us ",
     "description": "Zipcode data",
     "homepage": "http://federalgovernmentzipcodes.us/license.html",
-    "keywords": ["zipcodes", "spatial"],
-    "licenses": [{"name": ""}],
+    "keywords": [
+        "zipcodes",
+        "spatial"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "name": "zipcodes",
     "resources": [
         {
@@ -179,5 +186,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Zipcodes dataset",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

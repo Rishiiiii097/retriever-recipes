@@ -1,3 +1,4 @@
+version = "1.0.1"
 # -*- coding: utf-8 -*-
 #retriever
 

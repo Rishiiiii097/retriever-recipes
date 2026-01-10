@@ -2,8 +2,17 @@
     "citation": "John Prendergast, Ellen Bazeley-White, Owen Smith, John Lawton, Pablo Inchausti, et al. 2010. The Global Population Dynamics Database. Knowledge Network for Biocomplexity. doi:10.5063/F1BZ63Z8.",
     "description": "GDPP conatins animal and plant population data, with about five thousand separate time series, population counts, taxonomic details of about 1400 species.",
     "homepage": "https://knb.ecoinformatics.org/view/doi:10.5063/F1BZ63Z8",
-    "keywords": ["Time series data", "animal populations", "plant populations", "count data"],
-    "licenses": [{"name": "CC-BY"}],
+    "keywords": [
+        "Time series data",
+        "animal populations",
+        "plant populations",
+        "count data"
+    ],
+    "licenses": [
+        {
+            "name": "CC-BY"
+        }
+    ],
     "encoding": "latin-1",
     "name": "global-population-dynamics",
     "resources": [
@@ -493,5 +502,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Global Population Dynamics Database",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }

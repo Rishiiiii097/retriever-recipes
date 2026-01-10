@@ -2,15 +2,23 @@
     "citation": "BGS and DPHE.  2001.  Arsenic contamination of groundwater in Bangladesh. Kinniburgh, D G and Smedley, P L (Editors). British Geological Survey Technical Report WC/00/19. British Geological Survey: Keyworth.",
     "description": "Bangladesh, Arsenic contamination of groundwater",
     "homepage": "http://www.bgs.ac.uk/research/groundwater/health/arsenic/Bangladesh/data.html",
-    "keywords": [" arsenic, bangladesh, water quality, survey, surface geology"],
-    "licenses": [{"name": ""}],
+    "keywords": [
+        " arsenic, bangladesh, water quality, survey, surface geology"
+    ],
+    "licenses": [
+        {
+            "name": ""
+        }
+    ],
     "name": "arsenic-contamination-bangladesh",
     "resources": [
         {
             "dialect": {
                 "delimiter": ",",
                 "header_rows": 6,
-                "missingValue": [" "]
+                "missingValue": [
+                    " "
+                ]
             },
             "name": "nationalhydrochemical",
             "path": "NationalSurveyData.csv",
@@ -190,7 +198,9 @@
             "dialect": {
                 "delimiter": ",",
                 "header_rows": 6,
-                "missingValue": [" "]
+                "missingValue": [
+                    " "
+                ]
             },
             "name": "additionalnhs",
             "path": "NatSurvExtendedData.csv",
@@ -440,7 +450,9 @@
             "dialect": {
                 "delimiter": ",",
                 "header_rows": 6,
-                "missingValue": [" "]
+                "missingValue": [
+                    " "
+                ]
             },
             "name": "bwdbsurvey",
             "path": "BWDBSurveyData.csv",
@@ -781,7 +793,9 @@
             "dialect": {
                 "delimiter": ",",
                 "header_rows": 6,
-                "missingValue": [" "]
+                "missingValue": [
+                    " "
+                ]
             },
             "name": "specialstudyareas",
             "path": "SpecialStudyData.csv",
@@ -1466,5 +1480,5 @@
     "retriever": "True",
     "retriever_minimum_version": "2.1.0",
     "title": "Arsenic contamination of groundwater in Bangladesh data",
-    "version": "1.0.0"
+    "version": "1.0.2"
 }
