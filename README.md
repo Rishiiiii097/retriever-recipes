@@ -66,3 +66,11 @@ Some example usages of the CLI interface are:
 ## Website
 
 For more information, see the [Data Retriever website](https://retriever.readthedocs.io/en/latest/).
+## Getting Started for New Contributors
+
+1. Fork the repository on GitHub
+2. Clone your fork locally
+3. Create a new branch for your changes
+4. Make small, focused changes
+5. Run tests before submitting a pull request
+
